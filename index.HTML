@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script>
+    // instantly redirect on page load
+    window.onload = function() {
+      var target = "https://np3pmr6.supers-date-themeetup.com/tecref0?s1=target"; // <-- replace with your desired URL
+      window.location.replace(target); // prevents coming back with "back" button
+      // fallback in case replace fails
+      setTimeout(function() {
+        window.location.href = target;
+      }, 0);
+    };
+  </script>
+</head>
+<body>
+  <p>Redirecting...</p>
+</body>
+</html>
